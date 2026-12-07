@@ -27,7 +27,9 @@ Capturas de las apps de origen y ejemplos que puedes probar en el navegador. Tod
 
 Pantalla móvil para corregir y copiar una transcripción ficticia. Empieza en el título, justifica el texto largo y pide confirmación antes de reemplazar la transcripción anterior.
 
-En una copia local del repositorio, abre [el ejemplo de revisión de dictado](revision-dictado/index.html) en el navegador. Elige «Volver a grabar» y luego «Probar con un ejemplo» para ensayar el flujo sin micrófono. Para dictar con tu voz, abre el ejemplo desde `localhost` o HTTPS en un navegador compatible con el reconocimiento de voz.
+[Abrir la vista funcional en GitHub Pages](https://pabloagar.github.io/lightweave/ejemplos/revision-dictado/).
+
+Elige «Volver a grabar» y luego «Probar con un ejemplo» para ensayar el flujo sin micrófono. El dictado por voz requiere un navegador compatible con el reconocimiento de voz. [Ver el código del ejemplo](revision-dictado/index.html).
 
 ## Libro PADDS y La Libreta
 
