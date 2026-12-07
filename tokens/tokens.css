@@ -1,0 +1,89 @@
+/* Lightweave — generated from tokens.json */
+:root, [data-theme="petroleo"] {
+  --fondo: #f6f4ef;
+  --superficie: #ffffff;
+  --neutro: #e9e5dc;
+  --linea: #e2ded6;
+  --divisor: #ece8e0;
+  --borde-control: #8f887c;
+  --tinta: #1e2a2e;
+  --tinta-suave: #55626a;
+  --acento: #0b5c6b;
+  --acento-hover: #08434e;
+  --acento-tinte: #e3eff1;
+  --sobre-acento: #ffffff;
+  --sobre-tinte: #33545b;
+  --foco: var(--acento);
+  --aviso-fondo: #fbf1d9;
+  --aviso-texto: #6b4e00;
+  --estado-proceso-fondo: #f6eedc;
+  --estado-proceso-texto: #74500f;
+  --estado-proceso-punto: #b7832b;
+  --estado-logrado-fondo: #e1f0e6;
+  --estado-logrado-texto: #22603b;
+  --estado-logrado-punto: #3e8e5a;
+  --estado-atrasado-fondo: #f7e3dd;
+  --estado-atrasado-texto: #973e27;
+  --estado-atrasado-punto: #b9573b;
+  --sombra-tarjeta: 0 1px 2px rgba(30, 42, 46, 0.06);
+  --sombra-dialogo: 0 20px 60px rgba(30, 42, 46, 0.18);
+}
+[data-theme="niebla"] {
+  --fondo: #f2f4f7;
+  --neutro: #e3e8ef;
+  --linea: #dce2ea;
+  --divisor: #e6eaf0;
+  --borde-control: #8792a2;
+  --tinta: #1a2233;
+  --tinta-suave: #536072;
+  --acento: #34558c;
+  --acento-hover: #253f6b;
+  --acento-tinte: #e4eaf4;
+  --sobre-tinte: #3a4f72;
+  --foco: var(--acento);
+}
+[data-theme="ciruela"] {
+  --fondo: #f7f5f8;
+  --neutro: #ece7ef;
+  --linea: #e5dfe8;
+  --divisor: #eee9f0;
+  --borde-control: #958b9b;
+  --tinta: #26202b;
+  --tinta-suave: #5e5666;
+  --acento: #5e4387;
+  --acento-hover: #47306a;
+  --acento-tinte: #ede7f4;
+  --sobre-tinte: #4e3f63;
+  --foco: var(--acento);
+}
+:root {
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 12px;
+  --espacio-4: 16px;
+  --espacio-5: 24px;
+  --espacio-6: 32px;
+  --espacio-7: 48px;
+  --radio-sm: 6px;
+  --radio-md: 10px;
+  --radio-lg: 14px;
+  --radio-pill: 999px;
+  --toque-min: 48px;
+  --toque-denso: 44px;
+  --nav-alto: 64px;
+  --ancho-calma: 640px;
+  --ancho-amplio: 1120px;
+  --acciones-max: 3;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.titulo { font-family: var(--font-sans); font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em; }
+.seccion { font-family: var(--font-sans); font-size: 22px; line-height: 28px; font-weight: 650; letter-spacing: -0.01em; }
+.subtitulo { font-family: var(--font-sans); font-size: 18px; line-height: 26px; font-weight: 600; }
+.cuerpo { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.cuerpo-grande { font-family: var(--font-sans); font-size: 18px; line-height: 27px; font-weight: 400; }
+.meta { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.etiqueta { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; }
+.fila-titulo { font-family: var(--font-sans); font-size: 15px; line-height: 21px; font-weight: 600; }
+.fila-meta { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 400; }
+.chip { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; }
