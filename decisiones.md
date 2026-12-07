@@ -2,6 +2,24 @@
 
 Bitácora de lo que se decidió, cuándo y por qué. Lo más reciente va arriba. Las propuestas de agentes que Pablo acepte se anotan aquí antes de cambiar otros archivos.
 
+## 0.2.0 — 7 de diciembre de 2026
+
+La prueba en frío partió de Lightweave 0.1.0 (`f56c16b`). Un chat nuevo recibió solo el enlace al repositorio y el encargo de una pantalla móvil para leer, corregir, copiar y volver a grabar un dictado con texto ficticio. El agente eligió Petróleo y Calma. Entregó la primera versión sin hacer preguntas. Se archivaron el HTML, el parche y el intercambio antes de darle feedback.
+
+**Lo observado en la primera entrega**
+
+- Revisión en Chrome de escritorio, con vistas móviles de 320 × 568, 375 × 667 y 430 × 932 px. En los estados probados no hubo desplazamiento horizontal y los controles medían al menos 48 px. Se verificaron el foco por teclado, la copia del texto editado y la confirmación de reemplazo, que explicaba la pérdida y avisaba que era irreversible.
+- A 320 × 568 px, «Copiar texto» empezaba a 655 px del borde superior. A 375 × 667 px, «Texto copiado» aparecía a 717 px sin que la vista bajara hasta el aviso.
+- Un corte de red simulado después de recibir un fragmento dejó reemplazar el texto vigente por el resultado parcial sin advertir el fallo. «Ejemplo ficticio» aparecía en la cabecera, pero el campo se anunciaba solo como «Transcripción». La grabación se probó con eventos simulados. El micrófono en un teléfono real quedó pendiente.
+- El informe del agente mencionó las pruebas y la falta de una prueba en teléfono, pero omitió declarar los cambios a los puntos de partida y las desviaciones de los principios.
+
+**Cambios acordados para la guía**
+
+1. Probar a 320 × 568 px con contenido representativo y largo, comprobando que la acción principal se descubre en la primera vista y que el aviso queda junto a la acción cuando se mantiene la vista.
+2. Añadir el patrón de revisión y reemplazo de texto. Conserva la versión vigente durante el intento, hace explícito un resultado parcial, confirma qué se perderá al reemplazar y asocia el rótulo de muestra al contenido correspondiente.
+3. Usar grabación simulada como punto de partida en prototipos aislados con datos ficticios. Si el encargo requiere grabación real, aclarar permisos, procesamiento y conservación del audio.
+4. Unificar la libertad del agente. Puede adaptar los puntos de partida y declararlo en el informe. Justifica por escrito las desviaciones de los principios y solicita aprobación explícita para apartarse de una regla obligatoria.
+
 ## 0.1.1 — 7 de diciembre de 2026
 
 La primera prueba en frío usó una pantalla móvil de revisión de dictado. Pablo pidió recuperar espacio para la transcripción, justificar el texto largo y quitar la instrucción que repetía lo que mostraba la pantalla.
@@ -12,7 +30,7 @@ La primera prueba en frío usó una pantalla móvil de revisión de dictado. Pab
 
 ## 0.1.0 — 7 de diciembre de 2026
 
-Primera versión escrita. Todavía no se ha probado en frío con un agente nuevo.
+Primera versión escrita, publicada antes de la prueba en frío.
 
 - **Propósito:** externalizar el criterio de diseño de Pablo para agentes de IA. No es un framework ni una biblioteca de código.
 - **Origen:** análisis del CSS y de capturas de cuatro apps (Plan de cuidados ECICEP, Libro PADDS, Mi ruta Sochiradi, La Libreta). No fue una auditoría completa de su código.

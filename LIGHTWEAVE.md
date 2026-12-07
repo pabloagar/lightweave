@@ -7,11 +7,16 @@ Lightweave es el criterio de diseño de Pablo Aguirre para sus aplicaciones. No 
 1. **Siempre**, antes de tocar una interfaz, lee este archivo y `reglas.md`.
 2. **Según la tarea**, lee solo lo que necesites:
    - Pantalla nueva o rediseño → `principios.md` y la sección de `patrones.md` que corresponda.
+   - Flujo para revisar texto generado o volver a grabar → [Revisar y reemplazar texto](patrones.md#revisar-y-reemplazar-texto).
    - Colores, letra, espacios o temas → `tokens/README.md` y `tokens/tokens.json`.
    - Lista larga, agenda, catálogo o tabla → «Variante densa» en `patrones.md`.
    - Instalar la app en el celular o el escritorio → `pwa.md` (solo si el proyecto lo pide).
    - Dudas sobre el estilo buscado → `ejemplos/README.md` y `referencias.md`.
-3. **Al terminar**, recorre `checklist.md` e informa al usuario qué puntos de partida cambiaste y qué principios rompiste, con su justificación.
+3. **Al terminar**, recorre `checklist.md` e informa qué verificaste, qué puntos de partida cambiaste, qué principios rompiste y por qué, y qué quedó pendiente.
+
+## Alcance de una vista previa
+
+Si el encargo es una vista previa aislada con datos ficticios, simula la grabación por defecto. Identifica la simulación en la pantalla y en la entrega. Si el encargo requiere grabación real, confirma según la especificación qué permiso se solicita, dónde se procesa el audio y si se guarda. Aclara con Pablo los puntos que falten antes de habilitar el micrófono.
 
 ## Las reglas en una página
 
@@ -32,12 +37,14 @@ Lightweave es el criterio de diseño de Pablo Aguirre para sus aplicaciones. No 
 
 **Principios (romperlos exige justificación escrita):** una idea por pantalla · lo principal primero · calma visual · las mismas palabras siempre · pensado para quien lo usa. Detalle y preguntas de prueba en `principios.md`.
 
-**Puntos de partida (cámbialos si algo calza mejor; solo avisa):** ver `reglas.md`.
+**Puntos de partida (puedes adaptarlos al proyecto e informar el cambio al entregar):** ver `reglas.md`.
 
 ## Tu libertad
 
-Lightweave quiere tu criterio, no obediencia ciega. Si crees que un principio o un punto de partida empeora el resultado en un caso concreto, propón la alternativa con tres líneas: qué cambias, qué principio protege y qué se pierde. Pablo decide. No modifiques los archivos de Lightweave por tu cuenta; las propuestas aceptadas se registran en `decisiones.md`.
+Adapta los puntos de partida cuando calcen mejor con el proyecto e indica qué cambiaste y por qué. Si te apartas de un principio, justifica por escrito qué cambiaste, qué principio proteges y qué se pierde. Para apartarte de una regla obligatoria, pide aprobación explícita de Pablo antes de hacerlo.
+
+Para cambiar la guía de Lightweave, presenta la propuesta a Pablo. Registra los cambios que apruebe en `decisiones.md`.
 
 ## Prioridad cuando hay conflicto
 
-Instrucciones del proyecto (su `CLAUDE.md`, `AGENTS.md` o especificación) > reglas obligatorias de Lightweave > preferencias estéticas > principios > puntos de partida. Si un proyecto contradice una regla obligatoria, pregunta a Pablo antes de seguir.
+Las reglas obligatorias de Lightweave requieren aprobación explícita de Pablo para cualquier excepción, incluso si la pide el proyecto. Para las demás decisiones, sigue las instrucciones del proyecto (su `CLAUDE.md`, `AGENTS.md` o especificación), luego las preferencias estéticas, los principios y los puntos de partida, en ese orden.

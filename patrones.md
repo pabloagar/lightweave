@@ -1,6 +1,6 @@
 # Patrones
 
-Soluciones probadas en las apps de Pablo. Son descripciones, no código obligatorio: `referencia/componentes.css` tiene una implementación de ejemplo que puedes copiar, adaptar o ignorar. Usa siempre los tokens (`var(--…)`), nunca un color suelto.
+Estos patrones recogen soluciones de las apps de Pablo y aprendizajes de pruebas como la revisión de dictado. Puedes copiar, adaptar o ignorar la implementación de ejemplo en `referencia/componentes.css`. Usa los tokens (`var(--…)`) para los colores.
 
 ## Variantes
 
@@ -56,6 +56,16 @@ En el celular, de 3 a 4 secciones abajo, al alcance del pulgar. Cada ítem con �
 ## Campo
 
 Etiqueta visible (pregunta o sustantivo claro), ayuda opcional, control de 48 px con borde `borde-control`, y error que dice qué hacer («Elige quién reevalúa este acuerdo») en `estado-atrasado-texto` con borde de 2 px. Enlaza todo con `for`/`id` y `aria-describedby`. Nunca el placeholder como única etiqueta.
+
+## Revisar y reemplazar texto
+
+Para corregir o copiar una transcripción y, si hace falta, generar otra antes de decidir cuál conservar.
+
+- Mantén el texto vigente y sus ediciones mientras se prepara el nuevo. Al cancelar, recibir un error o elegir «Conservar la anterior», vuelve al texto vigente con sus cambios.
+- Muestra el resultado antes de reemplazar el texto. Si el reemplazo borra el anterior o sus ediciones, explica qué se pierde y si se puede deshacer (O3). Ofrece acciones explícitas como «Reemplazar transcripción» y «Conservar la anterior».
+- Distingue permiso denegado, resultado vacío y resultado parcial. Explica lo que pasó y ofrece reintentar o volver a la revisión. Si el flujo permite usar el resultado parcial, rotúlalo como incompleto antes de ofrecer el reemplazo.
+- Pon «Ejemplo ficticio» junto al campo o al resultado de muestra (O4). Vincula el rótulo al campo con `aria-describedby` o inclúyelo en la etiqueta visible. En la vista de resultado, incorpora el rótulo al encabezado o a la descripción accesible de la región. Al cambiar el origen del texto, actualiza el rótulo.
+- Pon el aviso de copia junto al control y anúncialo sin mover el foco, por ejemplo con `role="status"`. Para una vista previa con grabación simulada, identifica ese estado en palabras.
 
 ## Aviso
 

@@ -16,7 +16,9 @@ Cada pantalla responde una sola pregunta de quien la usa («¿qué me toca revis
 
 **Pregunta:** ¿se nota en dos segundos cuál es la acción importante?
 
-Una acción destaca (botón principal relleno); las demás son secundarias o viven en el detalle o el menú. Lo que la persona necesita saber va arriba y en grande; lo accesorio, abajo y en `tinta-suave`. Lo que se usa poco no compite con lo que se usa siempre.
+Una acción destaca (botón principal relleno). Las demás son secundarias o viven en el detalle o el menú. Lo que la persona necesita saber va arriba y en grande. Lo accesorio va abajo y en `tinta-suave`. Lo que se usa poco no compite con lo que se usa siempre.
+
+En móvil, prueba la jerarquía con contenido representativo y largo a 320 × 568 px. Comprueba que la acción principal se descubre en la primera vista y que, cuando la acción mantiene la vista, su resultado se puede ver junto al control sin desplazarse.
 
 *En tus apps:* en ECICEP, «Agregar acuerdo» es el único botón relleno; el resto de acciones de cada acuerdo vive en su detalle.
 

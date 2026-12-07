@@ -24,12 +24,22 @@ Recorre esta lista al terminar una pantalla o una app. En tu informe, nombra lo 
 
 ## Principios
 - [ ] Puedo decir en una frase qué pregunta responde cada pantalla.
-- [ ] En dos segundos se nota cuál es la acción importante.
+- [ ] A 320 × 568 px, probé con contenido representativo y largo. En la primera vista se reconoce en dos segundos cuál es la acción importante.
+- [ ] Si la acción mantiene la vista, su confirmación o error se ve junto al control sin desplazamiento adicional.
 - [ ] Separé con espacio, no con adornos; un color domina.
 - [ ] Lo mismo se llama igual en toda la app.
 - [ ] Tamaño y densidad calzan con quienes usan la app.
 
+## Si la pantalla revisa o reemplaza texto
+
+- [ ] Probé el flujo normal, la cancelación y, según corresponda, el permiso denegado y los resultados vacíos y parciales. Al cancelar o reintentar se conserva el texto vigente y sus ediciones.
+- [ ] El resultado parcial se identifica como incompleto y el reemplazo explica qué se pierde y si se puede deshacer.
+- [ ] El rótulo de muestra está junto al texto y se anuncia al llegar al campo o al resultado con teclado y lector de pantalla.
+- [ ] La vista previa indica si la grabación es simulada. Si graba audio real, el permiso, el procesamiento y la conservación corresponden al alcance del proyecto.
+
 ## Informe al usuario
-- [ ] Qué puntos de partida cambié.
-- [ ] Qué principios rompí y la justificación.
-- [ ] Qué no pude probar (por ejemplo, un teléfono real).
+
+- [ ] Qué verifiqué, con anchos y altos de pantalla si corresponde.
+- [ ] Qué puntos de partida cambié y por qué.
+- [ ] Qué principios rompí, qué principio protegí y qué se pierde.
+- [ ] Qué quedó pendiente o fuera del alcance de la prueba, y si la grabación fue real o simulada cuando corresponde.

@@ -39,7 +39,7 @@ Cinco, con su pregunta de prueba: ver `principios.md`. Romper uno exige escribir
 
 ## 4. Puntos de partida
 
-Lo que Lightweave hace si nadie dice otra cosa. Cámbialos cuando algo calce mejor con el proyecto y solo menciónalo en tu informe.
+Lo que Lightweave hace si nadie dice otra cosa. Puedes adaptarlos cuando algo calce mejor con el proyecto. Indica en la entrega qué cambiaste y por qué.
 
 | Tema | Punto de partida | Origen |
 |---|---|---|
@@ -55,10 +55,13 @@ Lo que Lightweave hace si nadie dice otra cosa. Cámbialos cuando algo calce mej
 | Contenedores | Tarjeta blanca con borde fino y sombra casi nula; sin tarjetas dentro de tarjetas; sin degradados ni bordes de color a un costado. | ECICEP |
 | Formularios | Una pregunta por pantalla en formularios largos; agrupar si las personas lo prefieren. | GOV.UK |
 | Emojis | No se usan en la interfaz. | — |
+| Vista previa con dictado | Para una vista aislada con datos ficticios, usa una grabación simulada. Si el encargo requiere grabar audio real, define el permiso, el procesamiento y la conservación del audio según el proyecto. | Prueba en frío de Lightweave |
 | PWA | Solo si la app se va a instalar (la mayoría no lo necesita). | 3 de 4 apps |
 | Historial | En apps con registros contables o clínicos, anular conservando historial en vez de borrar. | La Libreta |
 | Densidad | Variante Calma; Densa para apps con mucha información. | Sochiradi |
 
 ## 5. Libertad del agente
 
-Puedes proponer algo mejor que cualquier principio o punto de partida si lo argumentas. Pablo decide. Las propuestas aceptadas se anotan en `decisiones.md` y pasan a la versión siguiente.
+En una implementación, adapta los puntos de partida e informa los cambios. Justifica por escrito cualquier desviación de un principio. Pide aprobación explícita de Pablo antes de apartarte de una regla obligatoria.
+
+Si propones un cambio a la guía, Pablo decide si se incorpora. Los cambios aprobados se registran en `decisiones.md`.

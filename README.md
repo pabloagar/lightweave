@@ -49,4 +49,4 @@ Nace del análisis de cuatro apps de Pablo: Plan de cuidados ECICEP, Libro PADDS
 
 ## Estado
 
-La primera prueba en frío, con una pantalla móvil de revisión de dictado, afinó las preferencias de cabecera, alineación y texto de interfaz. Ver `VERSION` y `decisiones.md`.
+La versión 0.2.0 incorpora los hallazgos de la prueba en frío con una pantalla móvil de revisión de dictado. Incluye verificaciones para pantallas de poca altura, un patrón para revisar y reemplazar texto, un alcance para las vistas previas y criterios para decidir cuándo pedir aprobación. Ver [las decisiones](decisiones.md#020--7-de-diciembre-de-2026).
