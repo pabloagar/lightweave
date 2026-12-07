@@ -47,4 +47,4 @@ Nace del análisis de cuatro apps de Pablo: Plan de cuidados ECICEP, Libro PADDS
 
 ## Estado
 
-Versión 0.1: primera versión escrita, todavía no probada en frío con un agente nuevo. Ver `decisiones.md`.
+La primera prueba en frío, con una pantalla móvil de revisión de dictado, afinó las preferencias de cabecera, alineación y texto de interfaz. Ver `VERSION` y `decisiones.md`.

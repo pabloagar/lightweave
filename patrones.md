@@ -37,7 +37,9 @@ Mostrar u ocultar contenido secundario (detalle de un bloque, ayuda, filtros ava
 
 ## Cabecera
 
-Barra superior con el nombre de la app en texto (sin logos inventados, O4), quién está usando y una acción como máximo. Por defecto blanca o neutra (`superficie`, borde inferior `linea`). Alternativa de color (`acento`, texto `sobre-acento`) para apps de marca fuerte; en ese caso no hay otro bloque grande de color en la pantalla.
+Usa una barra superior cuando aporte navegación, contexto o una acción global (E5). En el [Plan de cuidados ECICEP](ejemplos/README.md#plan-de-cuidados-ecicep--ecicep-planpng), la cabecera permite volver al inicio, muestra los datos de la atención y da acceso a la descarga. El título del plan va en el contenido. Si el título basta para orientar a la persona, comienza la pantalla con él.
+
+Cuando uses cabecera, el punto de partida es `superficie` con borde inferior `linea`. Para apps de marca fuerte se puede usar `acento` con texto `sobre-acento`. En ese caso, reserva los bloques grandes de color para la cabecera.
 
 ## Menú hamburguesa
 

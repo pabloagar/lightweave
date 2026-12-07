@@ -18,6 +18,9 @@ Recorre esta lista al terminar una pantalla o una app. En tu informe, nombra lo 
 - [ ] No hay triángulos sólidos ▶ ▼ ni el marcador nativo de `<details>`.
 - [ ] Lo expandible usa chevron, +/− o texto, y se puede abrir y cerrar.
 - [ ] Si hay menú hamburguesa, abre un desplegable o una pantalla, no un panel lateral.
+- [ ] Si hay cabecera, aporta navegación, contexto o una acción global. Cada ícono tiene una función clara.
+- [ ] Los párrafos largos están justificados y se leen bien en los anchos de pantalla probados.
+- [ ] Cada texto de ayuda aporta información que la persona necesita para actuar o entender las consecuencias.
 
 ## Principios
 - [ ] Puedo decir en una frase qué pregunta responde cada pantalla.

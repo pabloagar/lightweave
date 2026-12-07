@@ -26,6 +26,9 @@ Lightweave es el criterio de diseño de Pablo Aguirre para sus aplicaciones. No 
 - Sin triángulos sólidos de expansión (▶ ▼), incluido el marcador nativo de `<details>/<summary>`: ocúltalo.
 - Expandir y contraer sí: con chevron, signo más o texto. Elige el que mejor se integre; no hay uno obligatorio.
 - Menú hamburguesa permitido. Abre un menú desplegable o una pantalla de menú, **nunca un panel lateral que se desliza** (drawer).
+- Evita las barras de marca con íconos genéricos. Usa la cabecera para navegación, contexto o una acción global, como en [ECICEP](ejemplos/README.md#plan-de-cuidados-ecicep--ecicep-planpng).
+- Justifica los párrafos largos, incluso en campos editables como una transcripción.
+- Quita los textos que repiten lo que ya comunica un título, un campo o un botón.
 
 **Principios (romperlos exige justificación escrita):** una idea por pantalla · lo principal primero · calma visual · las mismas palabras siempre · pensado para quien lo usa. Detalle y preguntas de prueba en `principios.md`.
 

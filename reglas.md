@@ -29,6 +29,9 @@ Gustos de Pablo. Se respetan siempre, pero **nunca a costa de una función**.
 | E2 | **Expandir y contraer se mantiene**, con un indicador integrado al diseño. | Chevron de línea que gira, signo más/menos o texto («Ver más» / «Ver menos»). Elige el que mejor calce; no hay uno obligatorio. |
 | E3 | **Menú hamburguesa permitido.** | Abre un menú desplegable bajo el botón o una pantalla de menú completa. |
 | E4 | **Sin paneles laterales que se deslizan** (drawers). | Para secciones: menú (E3) o navegación inferior. Para detalle: diálogo. |
+| E5 | **Evita las barras de marca con íconos genéricos.** | Usa una cabecera cuando aporte navegación, contexto o una acción global. Si la pantalla se entiende con su título, empieza ahí. Ver [Plan de cuidados ECICEP](ejemplos/README.md#plan-de-cuidados-ecicep--ecicep-planpng). |
+| E6 | **Justifica los párrafos largos.** | Alinea el texto corrido a ambos márgenes, también en campos editables como una transcripción. Deja la última línea de cada párrafo alineada al inicio. |
+| E7 | **Quita los textos que dicen lo obvio.** | Borra las frases que repiten lo que ya comunica un título, un campo o un botón. Conserva la ayuda necesaria para actuar y entender las consecuencias. |
 
 ## 3. Principios
 
@@ -40,7 +43,7 @@ Lo que Lightweave hace si nadie dice otra cosa. Cámbialos cuando algo calce mej
 
 | Tema | Punto de partida | Origen |
 |---|---|---|
-| Cabecera | Blanca o neutra (`superficie` con borde `linea`). De color (`acento`) como alternativa para apps de marca fuerte. | ECICEP, La Libreta |
+| Cabecera | Cuando aporte navegación, contexto o una acción global (E5), usa `superficie` con borde `linea`. El color `acento` es una alternativa para apps de marca fuerte. | ECICEP, La Libreta |
 | Tipografía | Fuente del sistema (carga cero, funciona sin conexión). | Libro PADDS |
 | Tema | Petróleo. También Niebla y Ciruela, o uno nuevo que cumpla O1. | Libro PADDS, ECICEP |
 | Color | Un color de acento dominante; los colores de estado solo para estados. | Las 4 apps |

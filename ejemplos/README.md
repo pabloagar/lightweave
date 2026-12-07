@@ -6,6 +6,7 @@ Capturas de las apps de origen, con lo que conviene imitar. Todos los datos que 
 
 ![Plan de cuidados ECICEP](ecicep-plan.png)
 
+- **Cabecera funcional.** La fila superior reúne el acceso al inicio, los datos de la atención y la descarga. «Plan de cuidados consensuado» abre el contenido y la fecha bajo el título agrega contexto.
 - **Una acción principal:** «Agregar acuerdo» es el único botón relleno de la pantalla.
 - **Una idea por pantalla:** el segmentado «Para mi control / Por eje» cambia la vista sin abrir otra pantalla.
 - **Tarjeta bien jerarquizada:** categoría y estado arriba; el problema en grande; el acuerdo destacado en un bloque tintado; metadatos abajo en gris.

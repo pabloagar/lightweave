@@ -2,6 +2,14 @@
 
 Bitácora de lo que se decidió, cuándo y por qué. Lo más reciente va arriba. Las propuestas de agentes que Pablo acepte se anotan aquí antes de cambiar otros archivos.
 
+## 0.1.1 — 7 de diciembre de 2026
+
+La primera prueba en frío usó una pantalla móvil de revisión de dictado. Pablo pidió recuperar espacio para la transcripción, justificar el texto largo y quitar la instrucción que repetía lo que mostraba la pantalla.
+
+- Evitar las barras de marca con íconos genéricos. ECICEP es la referencia para usar la cabecera como espacio de navegación, contexto y acciones.
+- Justificar los párrafos largos de texto corrido, incluso en campos editables como una transcripción.
+- Quitar los textos que repiten información visible en títulos, campos o botones.
+
 ## 0.1.0 — 7 de diciembre de 2026
 
 Primera versión escrita. Todavía no se ha probado en frío con un agente nuevo.
@@ -24,7 +32,6 @@ Primera versión escrita. Todavía no se ha probado en frío con un agente nuevo
 
 ## Pendientes
 
-- Prueba en frío: un agente nuevo, solo con esta carpeta, diseña una pantalla real. Ajustar según lo que pregunte o haga mal.
 - Capturas del Libro PADDS y La Libreta para `ejemplos/`.
 - Verificar licencias de Figtree, Fraunces y Barlow si se quieren ofrecer como opciones.
 - Elegir licencia del repositorio (hoy no tiene: todos los derechos reservados por defecto).
