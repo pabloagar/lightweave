@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-CL" data-theme="petroleo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Lee, corrige y copia una transcripción de dictado.">
+  <title>Revisar dictado</title>
+  <link rel="stylesheet" href="../../tokens/tokens.css">
+  <link rel="stylesheet" href="../../referencia/componentes.css">
+  <link rel="stylesheet" href="dictado.css">
+  <script src="dictado.js" defer></script>
+</head>
+<body class="lw lw-pagina">
+  <svg class="iconos" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="microfono" viewBox="0 0 24 24">
+      <rect x="9" y="3" width="6" height="12" rx="3"/>
+      <path d="M5.5 11v1a6.5 6.5 0 0 0 13 0v-1M12 18.5V21m-3 0h6"/>
+    </symbol>
+    <symbol id="copiar" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" rx="2"/>
+      <path d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/>
+    </symbol>
+    <symbol id="detener" viewBox="0 0 24 24">
+      <rect x="6" y="6" width="12" height="12" rx="2"/>
+    </symbol>
+  </svg>
+
+  <main class="lw-contenido dictado">
+    <section id="revision" class="vista" aria-labelledby="titulo-revision">
+      <h1 class="titulo" id="titulo-revision" tabindex="-1">Revisar dictado</h1>
+
+      <div class="editor">
+        <div class="editor-cabecera">
+          <label class="subtitulo" id="etiqueta-transcripcion" for="transcripcion">Transcripción ficticia</label>
+          <span class="meta lw-suave" id="conteo"></span>
+        </div>
+        <textarea class="cuerpo-grande" id="transcripcion" rows="10" spellcheck="true" placeholder="Escribe o vuelve a grabar tu dictado.">El sábado vamos a preparar el huerto del barrio. Primero hay que llevar tierra y semillas a la sede. Después vamos a repartir las herramientas y armar los canteros entre todos.
+
+Si llueve, hacemos el intercambio de semillas bajo techo. Antes de irnos, acordemos quién va a regar durante la semana y dejemos anotado el próximo encuentro.</textarea>
+      </div>
+
+      <div>
+        <div class="acciones acciones-revision">
+          <button class="lw-boton lw-boton--principal" id="copiar-texto" type="button">
+            <svg class="icono" aria-hidden="true"><use href="#copiar"/></svg>
+            Copiar texto
+          </button>
+          <button class="lw-boton" id="volver-a-grabar" type="button">
+            <svg class="icono" aria-hidden="true"><use href="#microfono"/></svg>
+            Volver a grabar
+          </button>
+        </div>
+        <p class="mensaje meta" id="estado-copia" role="status"></p>
+      </div>
+    </section>
+
+    <section id="grabacion" class="vista" aria-labelledby="titulo-grabacion" hidden>
+      <div class="introduccion">
+        <h1 class="titulo" id="titulo-grabacion" tabindex="-1">Volver a grabar</h1>
+        <p>Tu transcripción actual se conserva mientras grabas.</p>
+      </div>
+
+      <div class="lw-tarjeta" id="preparar">
+        <h2 class="subtitulo">Nueva grabación</h2>
+        <p id="ayuda-microfono">Puedes usar el micrófono o probar con otro ejemplo ficticio.</p>
+        <p class="mensaje error meta" id="error-grabacion" role="status"></p>
+        <div class="acciones">
+          <button class="lw-boton lw-boton--principal" id="grabar" type="button" aria-describedby="ayuda-microfono">
+            <svg class="icono" aria-hidden="true"><use href="#microfono"/></svg>
+            Iniciar grabación
+          </button>
+          <button class="lw-boton" id="simular" type="button">Probar con un ejemplo</button>
+        </div>
+      </div>
+
+      <div class="lw-tarjeta" id="grabando" hidden>
+        <h2 class="subtitulo" id="estado-grabacion" role="status" tabindex="-1"></h2>
+        <p id="ayuda-grabando"></p>
+        <button class="lw-boton lw-boton--principal" id="detener-grabacion" type="button">
+          <svg class="icono" aria-hidden="true"><use href="#detener"/></svg>
+          Detener grabación
+        </button>
+      </div>
+      <button class="lw-boton lw-boton--texto cancelar" id="cancelar-grabacion" type="button">Cancelar</button>
+    </section>
+
+    <section id="resultado" class="vista" aria-labelledby="titulo-resultado" hidden>
+      <div class="introduccion">
+        <h1 class="titulo" id="titulo-resultado" tabindex="-1">Nueva transcripción</h1>
+        <p>Revisa el resultado antes de reemplazar la transcripción anterior.</p>
+      </div>
+
+      <div class="lw-tarjeta">
+        <p class="meta lw-suave" id="muestra-ficticia" hidden>Ejemplo ficticio</p>
+        <p class="cuerpo-grande muestra" id="texto-nuevo"></p>
+      </div>
+      <div class="confirmacion">
+        <p id="efecto-reemplazo">Si la reemplazas, perderás el texto anterior y sus cambios. No podrás recuperarlos.</p>
+        <div class="acciones">
+          <button class="lw-boton lw-boton--peligro" id="reemplazar" type="button" aria-describedby="efecto-reemplazo">Reemplazar transcripción</button>
+          <button class="lw-boton" id="conservar" type="button">Conservar la anterior</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

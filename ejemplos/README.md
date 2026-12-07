@@ -1,6 +1,6 @@
 # Ejemplos
 
-Capturas de las apps de origen, con lo que conviene imitar. Todos los datos que aparecen son sintéticos.
+Capturas de las apps de origen y ejemplos que puedes probar en el navegador. Todos los datos que aparecen son sintéticos.
 
 ## Plan de cuidados ECICEP — `ecicep-plan.png`
 
@@ -22,6 +22,12 @@ Capturas de las apps de origen, con lo que conviene imitar. Todos los datos que 
 - **Una acción por fila** (+) y el detalle al tocar.
 - **Navegación inferior** con cuatro secciones, ícono y palabra.
 - **Ojo:** la cabecera de color y el naranjo de acento son la alternativa de marca fuerte, no el punto de partida. Y el chevron «⌄» que muestra es correcto; no lo reemplaces por un triángulo sólido.
+
+## Revisión de dictado
+
+Pantalla móvil para corregir y copiar una transcripción ficticia. Empieza en el título, justifica el texto largo y pide confirmación antes de reemplazar la transcripción anterior.
+
+En una copia local del repositorio, abre [el ejemplo de revisión de dictado](revision-dictado/index.html) en el navegador. Elige «Volver a grabar» y luego «Probar con un ejemplo» para ensayar el flujo sin micrófono. Para dictar con tu voz, abre el ejemplo desde `localhost` o HTTPS en un navegador compatible con el reconocimiento de voz.
 
 ## Libro PADDS y La Libreta
 
