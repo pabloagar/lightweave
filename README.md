@@ -6,6 +6,8 @@ No es un framework ni una biblioteca de código: son archivos Markdown, un JSON 
 
 Busca interfaces **simples, calmadas e intuitivas**. Es fijo en lo que protege a las personas y en el criterio de Pablo, y libre en tipografía, paleta, forma y tecnología.
 
+[Probar la pantalla de revisión de dictado](https://pabloagar.github.io/lightweave/ejemplos/revision-dictado/)
+
 ## Qué contiene
 
 | Archivo | Para qué |
